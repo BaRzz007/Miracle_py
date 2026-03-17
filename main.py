@@ -38,8 +38,8 @@ def main():
         last_action = undo_stack.pop()
         print("Last action undone:", last_action)
         
-        print("\mRemaining Stack:")
+        print("\nRemaining Stack:")
         print(undo_stack.display())
         
-        if __name__ == "__main__":
-            main()
+if __name__ == "__main__":
+    main()
