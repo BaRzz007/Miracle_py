@@ -31,7 +31,7 @@ class Stack:
                 
     def size(self):
         """Return the number of items in the stack."""
-        return lenz(self.items)
+        return len(self.items)
                 
     def display(self):
         """Display stack contents."""

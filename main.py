@@ -4,7 +4,7 @@ Demonstrates interaction between Stack, Queue and Linked List.
 """
 
 from stack import Stack
-from queue import Queue
+from task_queue import Queue
 from linkedlist import SinglyLinkedList
 
 def main():
